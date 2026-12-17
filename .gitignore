@@ -9,6 +9,13 @@ dist/
 web-build/
 expo-env.d.ts
 
+# Local review files and tool caches
+/tmp/
+/outputs/screenshots/
+/.playwright-mcp/
+__pycache__/
+*.py[cod]
+
 # Native
 .kotlin/
 *.orig.*

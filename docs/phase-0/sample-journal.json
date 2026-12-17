@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "habits": [
+    {"id":"walk","name":"Walk","created":"2026-12-14","window":"Evening","versions":{"Full":"Park loop","Mini":"Around the block","Micro":"At the gate"}}
+  ],
+  "entries":{"2026-12-14/walk":{"result":"done","tier":"Mini","actionId":"test-1","loggedAt":"2026-12-14T12:00:00Z"}},
+  "energy":{"2026-12-14":"Steady","2026-12-16":"Low"},
+  "pauses":[]
+}

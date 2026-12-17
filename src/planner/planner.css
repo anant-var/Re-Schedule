@@ -1,0 +1,83 @@
+main.planner {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  background-color: #fafbf7;
+  color: #193b32;
+  scrollbar-color: #8aa394 transparent;
+  scrollbar-width: thin;
+}
+.planner, .planner-sheet {
+  caret-color: #185a45;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.planner ::selection, .planner-sheet ::selection { background: #c5e595; color: #193b32; }
+:is(.planner, .planner-sheet) :focus-visible {
+  outline: 3px solid #226550;
+  outline-offset: 2px;
+}
+:is(.planner, .planner-sheet) [role=button]:focus-visible,
+:is(.planner, .planner-sheet) button:focus-visible { outline-offset: -3px; box-shadow: inset 0 0 0 4px #fff; }
+:is(.planner, .planner-sheet) svg { flex-shrink: 0; }
+[data-testid="garden-scene"] [style*="background-image"],
+[data-testid="garden-scene"] img { image-rendering: pixelated; }
+dialog.planner-sheet {
+  width: min(492px, calc(100% - 40px));
+  max-height: min(90dvh, 870px);
+  border: 0;
+  padding: 24px;
+  border-radius: 22px;
+  color: #193b32;
+  background: #fafbf7;
+  box-shadow: 0 16px 60px #17372d24;
+}
+dialog.planner-sheet:modal, dialog.planner-sheet::backdrop { overscroll-behavior: contain; }
+dialog.planner-sheet::backdrop { overflow: hidden; background: #132f2866; }
+label.planner-field {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  font: 14px/21px DMBold, sans-serif;
+  color: #193b32;
+}
+label.planner-field input {
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #81978b;
+  font: 16px DMSans, sans-serif;
+  color: inherit;
+  background: white;
+}
+@media (max-width: 560px) {
+  dialog.planner-sheet {
+    width: 100%;
+    max-width: 100%;
+    max-height: 94dvh;
+    margin: auto 0 0;
+    padding: 20px 20px calc(20px + env(safe-area-inset-bottom));
+    border-radius: 22px 22px 0 0;
+  }
+}
+@media (hover: hover) {
+  :is(.planner, .planner-sheet) :is(button, [role=button]):enabled:hover {
+    filter: brightness(.95);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.planner-sheet[open] { animation: sheet-enter 190ms ease-out; }
+  :is(.planner, .planner-sheet) button { transition: opacity 120ms ease-out, scale 120ms ease-out; }
+  :is(.planner, .planner-sheet) button:enabled:active { scale: .98; }
+}
+@keyframes sheet-enter {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}

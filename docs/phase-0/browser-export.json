@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "habits": [
+    {
+      "name": "Morning stretch",
+      "window": "Morning",
+      "versions": {
+        "Full": "Stretch for fifteen minutes",
+        "Mini": "Stretch for five minutes",
+        "Micro": "Stretch once"
+      },
+      "id": "4c8120d4-135b-4605-ad54-4f7f672e0fd4",
+      "created": "2026-12-16",
+      "starts": "2026-12-23"
+    },
+    {
+      "name": "Timed journal",
+      "window": "Morning",
+      "time": "08:30",
+      "versions": {
+        "Full": "Write one page",
+        "Mini": "Write three lines",
+        "Micro": "Write one line"
+      },
+      "id": "c8e4dd7a-5f93-41c1-aedf-0e5b402f8171",
+      "created": "2026-12-16",
+      "starts": "2026-12-20"
+    },
+    {
+      "name": "Daily reading",
+      "window": "Evening",
+      "versions": {
+        "Full": "Read for 30 minutes",
+        "Mini": "Read for 10 minutes",
+        "Micro": "Read one page"
+      },
+      "id": "30fcfa95-7450-4ece-8c84-1f610c02c069",
+      "created": "2026-12-16",
+      "starts": "2026-12-16"
+    }
+  ],
+  "entries": {
+    "2026-12-16/30fcfa95-7450-4ece-8c84-1f610c02c069": {
+      "tier": "Micro",
+      "result": "done",
+      "actionId": "d08e5fef-1dcb-4af1-abed-173cceb734c4",
+      "loggedAt": "2026-12-16T17:15:03.367Z",
+      "description": "Read one page",
+      "window": "Evening"
+    }
+  },
+  "energy": {
+    "2026-12-16": "Low"
+  },
+  "pauses": [
+    {
+      "start": "2026-12-16",
+      "end": "2026-12-16"
+    }
+  ]
+}

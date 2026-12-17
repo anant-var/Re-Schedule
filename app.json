@@ -1,11 +1,16 @@
 {
   "expo": {
-    "name": "Re-schedule",
-    "slug": "Re-schedule",
+    "name": "Re-Schedule",
+    "slug": "re-schedule",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite"
+    ],
     "ios": {
       "supportsTablet": true
     },
@@ -19,7 +24,9 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "static"
     }
   }
 }

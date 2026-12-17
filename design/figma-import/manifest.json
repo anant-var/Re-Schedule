@@ -1,0 +1,15 @@
+{
+  "name": "Re-Schedule · Build design boards",
+  "id": "1762738190641553002",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}
